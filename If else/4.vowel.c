@@ -1,4 +1,4 @@
-// Accept a lowercase character from the user and check whether the character is a vowel or consonant.
+// 4. Accept a lowercase character from the user and check whether the character is a vowel or consonant.
  
 #include <stdio.h>
  
